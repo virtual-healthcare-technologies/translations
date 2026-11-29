@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T00:17:08.433Z",
+  "generatedAt": "2026-11-29T18:58:30.346Z",
   "sourceRepo": "virtual-healthcare-technologies/vht-ai-production",
-  "sourceCommit": "aa8645c7b24ee84671f24883414dafcbf1a98ec0",
+  "sourceCommit": "51bf3c5c1b8c45b3251cae2ec03d9b218020a214",
   "languages": [
     "en",
     "fr",
@@ -90,7 +90,7 @@
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -157,14 +157,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "fr": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -231,14 +231,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "ja": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -305,14 +305,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "zh-CN": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -379,14 +379,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "es": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -453,14 +453,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "de": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -527,14 +527,14 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     },
     "pt": {
       "public": 3935,
       "address": 68,
       "advanced-forms": 108,
       "allergen-catalog": 165,
-      "allergies": 67,
+      "allergies": 70,
       "auth-beta-agreement": 19,
       "body": 52,
       "conditions": 239,
@@ -601,7 +601,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15402
+      "total": 15405
     }
   }
 }
