@@ -231,6 +231,8 @@
   "Hanging Knee Raise": "ハンギングニーレイズ",
   "Hanging Leg Raise": "ハンギングレッグレイズ",
   "Hash Browns": "ハッシュブラウン",
+  "Health Connect is connected. Your manual entry will override today's synced steps.": "Health Connectと連携しています。手動入力の内容が今日の同期済み歩数より優先されます。",
+  "Health Connect is connected. Your manual entry will override today's synced water for this day.": "Health Connectと連携しています。この日の同期済み水分量より手動入力の内容が優先されます。",
   "Healthy Fats": "良質な脂質",
   "Hip Circumference (cm)": "ヒップ周囲径（cm）",
   "Hip Thrust": "ヒップスラスト",
