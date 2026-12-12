@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T08:14:30.766Z",
+  "generatedAt": "2026-12-12T10:50:07.906Z",
   "sourceRepo": "virtual-healthcare-technologies/vht-ai-production",
-  "sourceCommit": "72b3a4be2475f06ba90fdef231afddcdd3fa4cb7",
+  "sourceCommit": "5b4392f816adfc762da7f426c49c306212baf86f",
   "languages": [
     "en",
     "fr",
@@ -39,6 +39,7 @@
     "member-digital-twin",
     "member-doctor-share",
     "member-drinks",
+    "member-echna-sessions",
     "member-genetic",
     "member-health-sync",
     "member-health-sync-access",
@@ -113,6 +114,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -157,7 +159,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "fr": {
       "public": 3935,
@@ -187,6 +189,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -231,7 +234,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "ja": {
       "public": 3935,
@@ -261,6 +264,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -305,7 +309,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "zh-CN": {
       "public": 3935,
@@ -335,6 +339,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -379,7 +384,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "es": {
       "public": 3935,
@@ -409,6 +414,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -453,7 +459,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "de": {
       "public": 3935,
@@ -483,6 +489,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -527,7 +534,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     },
     "pt": {
       "public": 3935,
@@ -557,6 +564,7 @@
       "member-digital-twin": 676,
       "member-doctor-share": 94,
       "member-drinks": 135,
+      "member-echna-sessions": 60,
       "member-genetic": 246,
       "member-health-sync": 324,
       "member-health-sync-access": 33,
@@ -601,7 +609,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15407
+      "total": 15467
     }
   }
 }
