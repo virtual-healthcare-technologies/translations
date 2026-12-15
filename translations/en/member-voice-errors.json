@@ -1,0 +1,16 @@
+{
+  "Failed to extend voice session": "Failed to extend voice session",
+  "Failed to get voice session token": "Failed to get voice session token",
+  "Failed to resume voice session": "Failed to resume voice session",
+  "Failed to start voice session": "Failed to start voice session",
+  "Microphone access is off. Turn on Microphone for VHT in your phone's Settings, then try again.": "Microphone access is off. Turn on Microphone for VHT in your phone's Settings, then try again.",
+  "Microphone disconnected": "Microphone disconnected",
+  "Microphone is blocked. Allow the microphone for this site in your browser settings (often the lock icon next to the web address), then try again.": "Microphone is blocked. Allow the microphone for this site in your browser settings (often the lock icon next to the web address), then try again.",
+  "No microphone found — please connect a microphone.": "No microphone found — please connect a microphone.",
+  "Sign in required to start voice chat": "Sign in required to start voice chat",
+  "Voice connection closed unexpectedly. Please try again.": "Voice connection closed unexpectedly. Please try again.",
+  "Voice connection error": "Voice connection error",
+  "Voice connection timed out — please try again.": "Voice connection timed out — please try again.",
+  "Voice session error": "Voice session error",
+  "Voice session interrupted — please try again.": "Voice session interrupted — please try again."
+}

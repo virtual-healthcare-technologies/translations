@@ -1,0 +1,16 @@
+{
+  "Failed to extend voice session": "音声セッションを延長できませんでした",
+  "Failed to get voice session token": "音声セッションを開始できませんでした。もう一度お試しください。",
+  "Failed to resume voice session": "音声セッションを再開できませんでした",
+  "Failed to start voice session": "音声セッションを開始できませんでした",
+  "Microphone access is off. Turn on Microphone for VHT in your phone's Settings, then try again.": "マイクへのアクセスがオフになっています。スマートフォンの「設定」でVHTのマイクをオンにしてから、もう一度お試しください。",
+  "Microphone disconnected": "マイクが切断されました",
+  "Microphone is blocked. Allow the microphone for this site in your browser settings (often the lock icon next to the web address), then try again.": "マイクがブロックされています。ブラウザの設定でこのサイトのマイクを許可してから（多くの場合、ウェブアドレス横の鍵アイコンから設定できます）、もう一度お試しください。",
+  "No microphone found — please connect a microphone.": "マイクが見つかりません。マイクを接続してください。",
+  "Sign in required to start voice chat": "音声チャットを開始するにはサインインしてください",
+  "Voice connection closed unexpectedly. Please try again.": "音声接続が予期せず切断されました。もう一度お試しください。",
+  "Voice connection error": "音声接続エラー",
+  "Voice connection timed out — please try again.": "音声接続がタイムアウトしました。もう一度お試しください。",
+  "Voice session error": "音声セッションのエラー",
+  "Voice session interrupted — please try again.": "音声セッションが中断されました。もう一度お試しください。"
+}

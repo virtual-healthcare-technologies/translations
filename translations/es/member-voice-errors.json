@@ -1,0 +1,16 @@
+{
+  "Failed to extend voice session": "No se pudo ampliar la sesión de voz",
+  "Failed to get voice session token": "No se pudo iniciar la sesión de voz. Inténtalo de nuevo.",
+  "Failed to resume voice session": "No se pudo reanudar la sesión de voz",
+  "Failed to start voice session": "No se pudo iniciar la sesión de voz",
+  "Microphone access is off. Turn on Microphone for VHT in your phone's Settings, then try again.": "El acceso al micrófono está desactivado. Activa el micrófono para VHT en los Ajustes de tu teléfono y vuelve a intentarlo.",
+  "Microphone disconnected": "Micrófono desconectado",
+  "Microphone is blocked. Allow the microphone for this site in your browser settings (often the lock icon next to the web address), then try again.": "El micrófono está bloqueado. Permite el micrófono para este sitio en la configuración de tu navegador (a menudo en el icono del candado junto a la dirección web) y vuelve a intentarlo.",
+  "No microphone found — please connect a microphone.": "No se encontró ningún micrófono. Conecta un micrófono.",
+  "Sign in required to start voice chat": "Inicia sesión para empezar un chat de voz",
+  "Voice connection closed unexpectedly. Please try again.": "La conexión de voz se cerró de forma inesperada. Inténtalo de nuevo.",
+  "Voice connection error": "Error de conexión de voz",
+  "Voice connection timed out — please try again.": "Se agotó el tiempo de espera de la conexión de voz. Inténtalo de nuevo.",
+  "Voice session error": "Error en la sesión de voz",
+  "Voice session interrupted — please try again.": "La sesión de voz se interrumpió. Inténtalo de nuevo."
+}

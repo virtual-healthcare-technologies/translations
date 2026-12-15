@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T10:50:07.906Z",
+  "generatedAt": "2026-12-15T10:09:05.940Z",
   "sourceRepo": "virtual-healthcare-technologies/vht-ai-production",
-  "sourceCommit": "5b4392f816adfc762da7f426c49c306212baf86f",
+  "sourceCommit": "6bdeac40b9a4d910dbdd3586ab08b3c64eae748f",
   "languages": [
     "en",
     "fr",
@@ -77,6 +77,7 @@
     "member-stripe-billing",
     "member-sweep",
     "member-twin-path",
+    "member-voice-errors",
     "occupation",
     "occupation-catalog",
     "provider-basic",
@@ -152,6 +153,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -159,7 +161,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "fr": {
       "public": 3935,
@@ -227,6 +229,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -234,7 +237,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "ja": {
       "public": 3935,
@@ -302,6 +305,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -309,7 +313,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "zh-CN": {
       "public": 3935,
@@ -377,6 +381,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -384,7 +389,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "es": {
       "public": 3935,
@@ -452,6 +457,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -459,7 +465,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "de": {
       "public": 3935,
@@ -527,6 +533,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -534,7 +541,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     },
     "pt": {
       "public": 3935,
@@ -602,6 +609,7 @@
       "member-stripe-billing": 23,
       "member-sweep": 55,
       "member-twin-path": 162,
+      "member-voice-errors": 14,
       "occupation": 140,
       "occupation-catalog": 299,
       "provider-basic": 97,
@@ -609,7 +617,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15467
+      "total": 15481
     }
   }
 }

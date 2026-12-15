@@ -1,0 +1,16 @@
+{
+  "Failed to extend voice session": "无法延长语音会话",
+  "Failed to get voice session token": "无法启动语音会话，请重试。",
+  "Failed to resume voice session": "无法恢复语音会话",
+  "Failed to start voice session": "无法启动语音会话",
+  "Microphone access is off. Turn on Microphone for VHT in your phone's Settings, then try again.": "麦克风权限已关闭。请在手机“设置”中为 VHT 打开麦克风，然后重试。",
+  "Microphone disconnected": "麦克风已断开",
+  "Microphone is blocked. Allow the microphone for this site in your browser settings (often the lock icon next to the web address), then try again.": "麦克风已被阻止。请在浏览器设置中允许此网站使用麦克风（通常在网址旁的锁形图标中），然后重试。",
+  "No microphone found — please connect a microphone.": "未找到麦克风，请连接麦克风。",
+  "Sign in required to start voice chat": "请登录后开始语音聊天",
+  "Voice connection closed unexpectedly. Please try again.": "语音连接意外断开，请重试。",
+  "Voice connection error": "语音连接错误",
+  "Voice connection timed out — please try again.": "语音连接超时，请重试。",
+  "Voice session error": "语音会话错误",
+  "Voice session interrupted — please try again.": "语音会话已中断，请重试。"
+}
