@@ -93,7 +93,7 @@
   "You stopped this read. Nothing was saved.": "Sie haben diese Lesung gestoppt. Es wurde nichts gespeichert.",
   "Your limit resets at midnight UTC. Typing results is unlimited — nothing else changes.": "Ihr Limit wird um Mitternacht UTC zurückgesetzt. Das Eintippen von Ergebnissen ist unbegrenzt — alles andere bleibt gleich.",
   "Your previous report is still being read. Try again in a few moments.": "Ihr vorheriger Befund wird noch gelesen. Versuchen Sie es in wenigen Augenblicken erneut.",
-  "Your report is read by our AI provider to find the tests and values.": "Ihr Befund wird von unserem KI-Anbieter gelesen, um die Tests und Werte zu finden.",
+  "Your report is read by Anthropic, our AI service provider (xAI as a backup), to find the tests and values.": "Ihr Befund wird von Anthropic, unserem KI-Dienstleister (xAI als Ausweichlösung), gelesen, um die Tests und Werte zu finden.",
   "Your session expired. Sign in again, then try once more.": "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an und versuchen Sie es noch einmal.",
   "You’ve used today’s report reads": "Sie haben die heutigen Befund-Lesungen verbraucht",
   "as printed: {{name}}": "wie gedruckt: {{name}}",

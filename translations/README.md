@@ -1,6 +1,6 @@
 # VHT.ai UI strings (generated export)
 
-Generated 2026-12-15T10:09:05.940Z from `virtual-healthcare-technologies/vht-ai-production` @ `6bdeac40b9a4`.
+Generated 2026-12-22T02:36:54.906Z from `virtual-healthcare-technologies/vht-ai-production` @ `6bb20d7cc25d`.
 Do not edit these files in place: they are overwritten on every export.
 To propose a fix, open an issue or pull request in the public translations repo
 (see its top-level README).
@@ -15,12 +15,12 @@ To propose a fix, open an issue or pull request in the public translations repo
 
 | Language | Public site | Member app | Total |
 |----------|-------------|------------|-------|
-| en | 3935 | 11546 | 15481 |
-| fr | 3935 | 11546 | 15481 |
-| ja | 3935 | 11546 | 15481 |
-| zh-CN | 3935 | 11546 | 15481 |
-| es | 3935 | 11546 | 15481 |
-| de | 3935 | 11546 | 15481 |
-| pt | 3935 | 11546 | 15481 |
+| en | 3935 | 11569 | 15504 |
+| fr | 3935 | 11569 | 15504 |
+| ja | 3935 | 11569 | 15504 |
+| zh-CN | 3935 | 11569 | 15504 |
+| es | 3935 | 11569 | 15504 |
+| de | 3935 | 11569 | 15504 |
+| pt | 3935 | 11569 | 15504 |
 
 Languages: en, fr, ja, zh-CN, es, de, pt. Areas: 72 member-app areas plus the public site.

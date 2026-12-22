@@ -93,7 +93,7 @@
   "You stopped this read. Nothing was saved.": "この読み取りを中止しました。何も保存されていません。",
   "Your limit resets at midnight UTC. Typing results is unlimited — nothing else changes.": "利用上限はUTCの深夜0時にリセットされます。手入力は無制限で、他に変わりはありません。",
   "Your previous report is still being read. Try again in a few moments.": "前の報告書をまだ読み取っています。しばらくしてからもう一度お試しください。",
-  "Your report is read by our AI provider to find the tests and values.": "検査項目と数値を見つけるため、報告書は弊社のAIプロバイダーによって読み取られます。",
+  "Your report is read by Anthropic, our AI service provider (xAI as a backup), to find the tests and values.": "検査項目と数値を見つけるため、報告書は弊社のAIサービス提供者である Anthropic（予備として xAI）によって読み取られます。",
   "Your session expired. Sign in again, then try once more.": "セッションの有効期限が切れました。再度サインインしてもう一度お試しください。",
   "You’ve used today’s report reads": "本日分の報告書の読み取りを使い切りました",
   "as printed: {{name}}": "記載の名称：{{name}}",

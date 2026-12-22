@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T10:09:05.940Z",
+  "generatedAt": "2026-12-22T02:36:54.906Z",
   "sourceRepo": "virtual-healthcare-technologies/vht-ai-production",
-  "sourceCommit": "6bdeac40b9a4d910dbdd3586ab08b3c64eae748f",
+  "sourceCommit": "6bb20d7cc25dde20050701f8e09ddfa0b9722e62",
   "languages": [
     "en",
     "fr",
@@ -104,7 +104,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -124,7 +124,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -161,7 +161,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "fr": {
       "public": 3935,
@@ -180,7 +180,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -200,7 +200,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -237,7 +237,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "ja": {
       "public": 3935,
@@ -256,7 +256,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -276,7 +276,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -313,7 +313,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "zh-CN": {
       "public": 3935,
@@ -332,7 +332,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -352,7 +352,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -389,7 +389,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "es": {
       "public": 3935,
@@ -408,7 +408,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -428,7 +428,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -465,7 +465,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "de": {
       "public": 3935,
@@ -484,7 +484,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -504,7 +504,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -541,7 +541,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     },
     "pt": {
       "public": 3935,
@@ -560,7 +560,7 @@
       "instant": 126,
       "lifestyle": 102,
       "medications": 208,
-      "member-ai-consent": 20,
+      "member-ai-consent": 29,
       "member-audit-logic": 16,
       "member-beta-offer": 5,
       "member-billing": 47,
@@ -580,7 +580,7 @@
       "member-lab-upload": 103,
       "member-leftovers": 6,
       "member-lifestyle": 651,
-      "member-medical": 875,
+      "member-medical": 889,
       "member-messaging": 323,
       "member-notifications": 33,
       "member-occupational": 253,
@@ -617,7 +617,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15481
+      "total": 15504
     }
   }
 }

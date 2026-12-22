@@ -93,7 +93,7 @@
   "You stopped this read. Nothing was saved.": "You stopped this read. Nothing was saved.",
   "Your limit resets at midnight UTC. Typing results is unlimited — nothing else changes.": "Your limit resets at midnight UTC. Typing results is unlimited — nothing else changes.",
   "Your previous report is still being read. Try again in a few moments.": "Your previous report is still being read. Try again in a few moments.",
-  "Your report is read by our AI provider to find the tests and values.": "Your report is read by our AI provider to find the tests and values.",
+  "Your report is read by Anthropic, our AI service provider (xAI as a backup), to find the tests and values.": "Your report is read by Anthropic, our AI service provider (xAI as a backup), to find the tests and values.",
   "Your session expired. Sign in again, then try once more.": "Your session expired. Sign in again, then try once more.",
   "You’ve used today’s report reads": "You’ve used today’s report reads",
   "as printed: {{name}}": "as printed: {{name}}",
