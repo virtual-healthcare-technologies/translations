@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T17:10:26.240Z",
+  "generatedAt": "2026-12-26T17:20:04.314Z",
   "sourceRepo": "virtual-healthcare-technologies/vht-ai-production",
-  "sourceCommit": "b7deb0c3d4f86ce598eb87504f2ebcf3f172b0eb",
+  "sourceCommit": "4fda1e27302f49d1ed20afd276d6851fa4ad3aad",
   "languages": [
     "en",
     "fr",
@@ -101,7 +101,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -161,7 +161,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "fr": {
       "public": 3935,
@@ -177,7 +177,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -237,7 +237,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "ja": {
       "public": 3935,
@@ -253,7 +253,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -313,7 +313,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "zh-CN": {
       "public": 3935,
@@ -329,7 +329,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -389,7 +389,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "es": {
       "public": 3935,
@@ -405,7 +405,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -465,7 +465,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "de": {
       "public": 3935,
@@ -481,7 +481,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -541,7 +541,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     },
     "pt": {
       "public": 3935,
@@ -557,7 +557,7 @@
       "dosage": 139,
       "family": 110,
       "healthcare-catalog": 110,
-      "instant": 126,
+      "instant": 127,
       "lifestyle": 102,
       "medications": 208,
       "member-ai-consent": 29,
@@ -617,7 +617,7 @@
       "states": 180,
       "supplement-ingredients": 20,
       "surgeries": 55,
-      "total": 15506
+      "total": 15507
     }
   }
 }
